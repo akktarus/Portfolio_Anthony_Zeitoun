@@ -799,3 +799,14 @@ body.theme-pixhell { --accent-ink: #c8102e; }
   border-left: 10px solid var(--accent);
   border-radius: var(--radius);
 }
+
+/* ---------- What I am looking for (About) ---------- */
+.looking {
+  display: inline-block;
+  margin: 0.2rem 0 1rem;
+  padding: 0.45rem 0.9rem;
+  font-weight: 700;
+  background: var(--sun);
+  border: var(--line);
+  border-radius: 999px;
+}
