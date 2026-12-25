@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Radio story – Anthony Zeitoun</title>
+  <meta name="description" content="A story written and sound-designed in Reaper by Anthony Zeitoun, in the style of a radio show.">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body class="theme-radio">
+
+  <header class="topbar">
+    <div class="wrap">
+      <a class="home" href="../index.html">Anthony Zeitoun</a>
+      <nav aria-label="Sections">
+        <a href="../index.html#video-games">Video games</a>
+        <a href="../index.html#sound-design" aria-current="true">Sound design</a>
+        <a href="../index.html#other-projects">Other projects</a>
+        <a href="../about.html">About</a>
+        <a class="nav-contact" href="../about.html#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Banner: title and pitch -->
+    <section class="banner">
+      <div class="art" aria-hidden="true">
+        <span class="art-label">On air</span>
+        <canvas class="wave" data-wave="rendu3"></canvas>
+      </div>
+      <div class="wrap">
+        <p class="kind">Sound design</p>
+        <h1>Radio story</h1>
+        <p class="pitch">A story told like a radio show. I wrote the script, then built the whole sound design in Reaper.</p>
+      </div>
+    </section>
+
+    <div class="wrap">
+      <!-- Role panel: my role and the software, first thing a recruiter reads -->
+      <section class="role-panel" aria-label="My role and the software used">
+        <div>
+          <h2>My role</h2>
+          <ul class="badges">
+            <li class="badge role">Sound designer</li>
+            <li class="badge role">Writer</li>
+          </ul>
+        </div>
+        <div>
+          <h2>Software</h2>
+          <ul class="badges">
+            <li class="badge tool">Reaper</li>
+          </ul>
+        </div>
+        <div>
+          <h2>Project</h2>
+          <ul class="badges">
+            <li class="badge info">3 min 51</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="player" aria-label="Listen">
+        <div class="listen">
+          <button class="play" type="button" aria-pressed="false" aria-label="Play Radio story">
+            <svg class="icon-play" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z"/></svg>
+            <svg class="icon-pause" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 2.5h3v11h-3zM9.5 2.5h3v11h-3z"/></svg>
+          </button>
+          <canvas class="wave" data-wave="rendu3" role="img" aria-label="Waveform of Radio story. Click to jump to a moment."></canvas>
+          <audio preload="metadata" src="../assets/audio/rendu3-radio-story.mp3"></audio>
+        </div>
+      </section>
+
+      <!-- 01 -->
+      <section class="part" aria-labelledby="h-context">
+        <span class="num" aria-hidden="true">01</span>
+        <div>
+          <h2 id="h-context">How I made it</h2>
+          <p>
+            I started by writing a script. Then I built the whole sound in Reaper to turn it
+            into a story that sounds like a radio show.
+          </p>
+        </div>
+      </section>
+
+      <!-- 02 -->
+      <section class="part" aria-labelledby="h-goal">
+        <span class="num" aria-hidden="true">02</span>
+        <div>
+          <h2 id="h-goal">The goal</h2>
+          <ol class="decisions">
+            <li>
+              <ul class="badges"><li class="badge role">Sound design</li></ul>
+              <h3>Creating images without pictures</h3>
+              <p>This project was practice for one skill: making the listener see the scene in their head, with sound alone. There is no image to help, so every sound has to tell where we are and what is happening.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- 03 -->
+      <section class="part" aria-labelledby="h-learned">
+        <span class="num" aria-hidden="true">03</span>
+        <div>
+          <h2 id="h-learned">What I learned</h2>
+          <p class="lesson">I learned that sound alone can paint a picture, but only if I don't use too much of it. With too many sounds, the scene quickly becomes messy.</p>
+        </div>
+      </section>
+
+      <aside class="cta-contact" aria-label="Contact">
+        <p>Want to talk about this project?</p>
+        <div class="btns">
+          <a class="btn primary" href="mailto:zeitoun.anthony@gmail.com">Send me an email</a>
+          <a class="btn" href="https://www.linkedin.com/in/anthony-zeitoun-32725a230" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </aside>
+      <nav class="next" aria-label="Other projects">
+        <a class="btn ghost" href="../index.html">All projects</a>
+        <a class="btn primary" href="pixhell.html">Next: Pix&#x27;hell</a>
+      </nav>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <p>Anthony Zeitoun, 2026</p>
+      <p class="footer-links"><a href="mailto:zeitoun.anthony@gmail.com">Email</a> <a href="https://www.linkedin.com/in/anthony-zeitoun-32725a230" target="_blank" rel="noopener">LinkedIn</a> <a href="https://akktarus.itch.io" target="_blank" rel="noopener">itch.io</a> <a href="../about.html">About me</a></p>
+    </div>
+  </footer>
+
+  <script src="../assets/js/waveforms-data.js"></script>
+  <script src="../assets/js/waveform.js"></script>
+</body>
+</html>

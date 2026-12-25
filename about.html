@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About me – Anthony Zeitoun</title>
+  <meta name="description" content="About Anthony Zeitoun, game designer and sound designer: who he is, his skills and how to contact him.">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="about-page">
+
+  <header class="topbar">
+    <div class="wrap">
+      <a class="home" href="index.html">Anthony Zeitoun</a>
+      <nav aria-label="Sections">
+        <a href="index.html#video-games">Video games</a>
+        <a href="index.html#sound-design">Sound design</a>
+        <a href="index.html#other-projects">Other projects</a>
+        <a href="about.html" aria-current="page">About</a>
+        <a class="nav-contact" href="about.html#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap sheet">
+    <!-- ============ 1. Who I am + how to reach me (first thing visible) ============ -->
+    <!-- PHOTO SLOT: put your photo in assets/img/ (for example anthony-zeitoun.jpg)
+         and replace the src below. Until then, my pixel character stands in. -->
+    <figure class="tile photo-card">
+      <img class="pixel" src="assets/img/player.png" alt="Pixel art character from Into the Darkness, standing in for a photo of Anthony Zeitoun">
+    </figure>
+
+    <section class="tile id-card" id="contact" aria-labelledby="name">
+      <p class="player-tag">Player profile</p>
+      <h1 id="name">Anthony Zeitoun</h1>
+      <p class="title">Game Designer &amp; Sound Designer</p>
+      <p class="bio">
+        Passionate about playing and making games since I was little, I'm always trying new
+        styles of games to understand what players enjoy. Final year of video game studies at
+        the Haute École Albert Jacquard in Namur, Belgium.
+      </p>
+
+      <ul class="contact" aria-label="Contact me">
+        <li>
+          <a class="contact-btn" href="mailto:zeitoun.anthony@gmail.com">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5 12 13l8.5-6.5"/></svg>
+            <span><strong>Email</strong>zeitoun.anthony@gmail.com</span>
+          </a>
+        </li>
+        <li>
+          <a class="contact-btn" href="https://www.linkedin.com/in/anthony-zeitoun-32725a230" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2M3 12h18"/></svg>
+            <span><strong>LinkedIn</strong>anthony-zeitoun</span>
+          </a>
+        </li>
+        <li>
+          <a class="contact-btn" href="https://akktarus.itch.io" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8h10a4 4 0 0 1 4 4v3a3 3 0 0 1-5.3 1.9L14 15h-4l-1.7 1.9A3 3 0 0 1 3 15v-3a4 4 0 0 1 4-4z"/><path d="M8 11v3M6.5 12.5h3M15.5 12h.01M17.5 14h.01"/></svg>
+            <span><strong>itch.io</strong>akktarus.itch.io</span>
+          </a>
+        </li>
+        <!-- CV: assets/cv/Anthony-Zeitoun-CV.pdf (replace the file to update it) -->
+        <li>
+          <a class="contact-btn cv" href="assets/cv/Anthony-Zeitoun-CV.pdf" download>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>
+            <span><strong>My CV</strong>Download the PDF</span>
+          </a>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ============ 2. Skills at a glance ============ -->
+    <section class="tile skills-tile" aria-labelledby="h-skills">
+      <h2 id="h-skills">What I do</h2>
+      <div class="skill-grid">
+        <article class="mini">
+          <h3 class="s-blue">Game design</h3>
+          <p>Mechanics, pacing, levels and balancing tools.</p>
+          <ul class="badges"><li class="badge tool">Unreal Engine</li><li class="badge tool">Unity</li><li class="badge tool">Godot</li></ul>
+        </article>
+        <article class="mini">
+          <h3 class="s-coral">Sound design</h3>
+          <p>Creating and integrating game audio, telling stories with sound.</p>
+          <ul class="badges"><li class="badge tool">Wwise</li><li class="badge tool">Reaper</li></ul>
+        </article>
+        <article class="mini">
+          <h3 class="s-mint">Programming</h3>
+          <p>Gameplay systems that are easy to tweak.</p>
+          <ul class="badges"><li class="badge tool">C#</li><li class="badge tool">GDScript</li></ul>
+        </article>
+        <article class="mini">
+          <h3 class="s-pink">Event organisation</h3>
+          <p>Co-organising Pix'hell at the BIFFF since 2024.</p>
+          <ul class="badges"><li class="badge plain">Partners</li><li class="badge plain">Game selection</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ 3. My path ============ -->
+    <section class="tile" aria-labelledby="h-path">
+      <h2 id="h-path">My path</h2>
+      <p>
+        Before video games, I spent several years working in restaurants while travelling to
+        different countries. Then I went back to school to study video games.
+      </p>
+      <p>
+        I also did years of amateur theatre to push myself, and it gave me a taste for voice
+        acting in video games.
+      </p>
+    </section>
+
+    <!-- ============ 4. What drives me ============ -->
+    <section class="tile" aria-labelledby="h-drive">
+      <h2 id="h-drive">What drives me</h2>
+      <p>
+        I'm passionate about what games can bring to players. I keep growing my culture in
+        games, films and music, and I often dive into one style to understand what it brings
+        compared to the others. I love narrative games as much as gameplay-first games.
+      </p>
+    </section>
+
+    <!-- ============ 5. Games that shaped me ============ -->
+    <section class="tile games-tile" aria-labelledby="h-games">
+      <h2 id="h-games">Games that shaped me</h2>
+      <p>These games have been with me all my life, in my ideas and in what I want to make. They are the ones that gave me my passion for creating video games.</p>
+      <div class="game-cards">
+        <article class="game-card g-sun">
+          <span class="genre-tag">Exploration &amp; mystery</span>
+          <h3>Outer Wilds</h3>
+          <p>Incredible music and visuals, and storytelling done perfectly. A lovable universe that pushes you to understand every part of what is going on. (No spoilers, I promise.)</p>
+        </article>
+        <article class="game-card g-pink">
+          <span class="genre-tag">MMORPG</span>
+          <h3>Dofus</h3>
+          <p>My first MMORPG. Its French humour still makes me laugh, and its fun, varied classes always make me want to reroll a new one. (But the Sram will always be number one in my heart.)</p>
+        </article>
+        <article class="game-card g-mint">
+          <span class="genre-tag">Action-adventure</span>
+          <h3>MediEvil</h3>
+          <p>Where I started playing on console as a kid: fun gameplay, a funny story and an incredible soundtrack. It's the game my father introduced me to, and we played it together from start to finish.</p>
+        </article>
+        <article class="game-card g-coral">
+          <span class="genre-tag">Point &amp; click</span>
+          <h3>Syberia</h3>
+          <p>Point-and-click games were how I moved from console to PC: puzzles, a magical and poetic world, and lovable characters.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <p>Anthony Zeitoun, 2026</p>
+      <p class="footer-links"><a href="mailto:zeitoun.anthony@gmail.com">Email</a> <a href="https://www.linkedin.com/in/anthony-zeitoun-32725a230" target="_blank" rel="noopener">LinkedIn</a> <a href="https://akktarus.itch.io" target="_blank" rel="noopener">itch.io</a> <a href="index.html">All projects</a></p>
+    </div>
+  </footer>
+</body>
+</html>
