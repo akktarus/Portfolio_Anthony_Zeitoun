@@ -8,6 +8,7 @@
   <link rel="stylesheet" href="../assets/css/style.css">
 </head>
 <body class="theme-dark">
+  <a class="skip" href="#main">Skip to content</a>
 
   <header class="topbar">
     <div class="wrap">
@@ -22,7 +23,7 @@
     </div>
   </header>
 
-  <main>
+  <main id="main" tabindex="-1">
     <!-- Banner: title and pitch -->
     <section class="banner">
       <img class="pixel" src="../assets/img/into-the-darkness-illustration.png" alt="">
@@ -59,7 +60,7 @@
           </ul>
         </div>
         <div class="play-link">
-          <a class="btn primary" href="https://akktarus.itch.io/into-the-darkness" target="_blank" rel="noopener">Play it on itch.io</a>
+          <a class="btn primary" href="https://akktarus.itch.io/into-the-darkness" target="_blank" rel="noopener">Play it on itch.io<span class="ext" aria-hidden="true">↗</span><span class="visually-hidden"> (opens in a new tab)</span></a>
         </div>
       </section>
 
@@ -136,13 +137,17 @@ else                        final_color = color_4;  // lightest green</code></pr
       </section>
 
       <aside class="cta-contact" aria-label="Contact">
-        <p>Want to talk about this project?</p>
+        <div>
+          <p>Want to talk about this project?</p>
+          <p class="cta-mail">zeitoun.anthony@gmail.com</p>
+        </div>
         <div class="btns">
           <a class="btn primary" href="mailto:zeitoun.anthony@gmail.com">Send me an email</a>
-          <a class="btn" href="https://www.linkedin.com/in/anthony-zeitoun-32725a230" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn" href="../assets/cv/Anthony-Zeitoun-CV.pdf" download>Download my CV</a>
+          <a class="btn" href="https://www.linkedin.com/in/anthony-zeitoun-32725a230" target="_blank" rel="noopener">LinkedIn<span class="ext" aria-hidden="true">↗</span><span class="visually-hidden"> (opens in a new tab)</span></a>
         </div>
       </aside>
-      <nav class="next" aria-label="Other projects">
+      <nav class="next" aria-label="Project navigation">
         <a class="btn ghost" href="../index.html">All projects</a>
         <a class="btn primary" href="limbo-sound-redesign.html">Next: Limbo – Sound redesign</a>
       </nav>
@@ -152,7 +157,7 @@ else                        final_color = color_4;  // lightest green</code></pr
   <footer class="footer">
     <div class="wrap">
       <p>Anthony Zeitoun, 2026</p>
-      <p class="footer-links"><a href="mailto:zeitoun.anthony@gmail.com">Email</a> <a href="https://www.linkedin.com/in/anthony-zeitoun-32725a230" target="_blank" rel="noopener">LinkedIn</a> <a href="https://akktarus.itch.io" target="_blank" rel="noopener">itch.io</a> <a href="../about.html">About me</a></p>
+      <p class="footer-links"><a href="mailto:zeitoun.anthony@gmail.com">Email</a> <a href="https://www.linkedin.com/in/anthony-zeitoun-32725a230" target="_blank" rel="noopener">LinkedIn<span class="ext" aria-hidden="true">↗</span><span class="visually-hidden"> (opens in a new tab)</span></a> <a href="https://akktarus.itch.io" target="_blank" rel="noopener">itch.io<span class="ext" aria-hidden="true">↗</span><span class="visually-hidden"> (opens in a new tab)</span></a> <a href="../about.html">About me</a></p>
     </div>
   </footer>
 </body>

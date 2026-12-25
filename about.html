@@ -8,6 +8,7 @@
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body class="about-page">
+  <a class="skip" href="#main">Skip to content</a>
 
   <header class="topbar">
     <div class="wrap">
@@ -22,7 +23,7 @@
     </div>
   </header>
 
-  <main class="wrap sheet">
+  <main class="wrap sheet" id="main" tabindex="-1">
     <!-- ============ 1. Who I am + how to reach me (first thing visible) ============ -->
     <!-- PHOTO SLOT: put your photo in assets/img/ (for example anthony-zeitoun.jpg)
          and replace the src below. Until then, my pixel character stands in. -->
@@ -51,14 +52,12 @@
         <li>
           <a class="contact-btn" href="https://www.linkedin.com/in/anthony-zeitoun-32725a230" target="_blank" rel="noopener">
             <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2M3 12h18"/></svg>
-            <span><strong>LinkedIn</strong>anthony-zeitoun</span>
-          </a>
+            <span><strong>LinkedIn</strong>anthony-zeitoun</span><span class="ext" aria-hidden="true">↗</span><span class="visually-hidden"> (opens in a new tab)</span></a>
         </li>
         <li>
           <a class="contact-btn" href="https://akktarus.itch.io" target="_blank" rel="noopener">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8h10a4 4 0 0 1 4 4v3a3 3 0 0 1-5.3 1.9L14 15h-4l-1.7 1.9A3 3 0 0 1 3 15v-3a4 4 0 0 1 4-4z"/><path d="M8 11v3M6.5 12.5h3M15.5 12h.01M17.5 14h.01"/></svg>
-            <span><strong>itch.io</strong>akktarus.itch.io</span>
-          </a>
+            <span><strong>itch.io</strong>akktarus.itch.io</span><span class="ext" aria-hidden="true">↗</span><span class="visually-hidden"> (opens in a new tab)</span></a>
         </li>
         <!-- CV: assets/cv/Anthony-Zeitoun-CV.pdf (replace the file to update it) -->
         <li>
@@ -152,7 +151,7 @@
   <footer class="footer">
     <div class="wrap">
       <p>Anthony Zeitoun, 2026</p>
-      <p class="footer-links"><a href="mailto:zeitoun.anthony@gmail.com">Email</a> <a href="https://www.linkedin.com/in/anthony-zeitoun-32725a230" target="_blank" rel="noopener">LinkedIn</a> <a href="https://akktarus.itch.io" target="_blank" rel="noopener">itch.io</a> <a href="index.html">All projects</a></p>
+      <p class="footer-links"><a href="mailto:zeitoun.anthony@gmail.com">Email</a> <a href="https://www.linkedin.com/in/anthony-zeitoun-32725a230" target="_blank" rel="noopener">LinkedIn<span class="ext" aria-hidden="true">↗</span><span class="visually-hidden"> (opens in a new tab)</span></a> <a href="https://akktarus.itch.io" target="_blank" rel="noopener">itch.io<span class="ext" aria-hidden="true">↗</span><span class="visually-hidden"> (opens in a new tab)</span></a> <a href="index.html">All projects</a></p>
     </div>
   </footer>
 </body>

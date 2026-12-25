@@ -8,6 +8,7 @@
   <link rel="stylesheet" href="../assets/css/style.css">
 </head>
 <body class="theme-radio">
+  <a class="skip" href="#main">Skip to content</a>
 
   <header class="topbar">
     <div class="wrap">
@@ -22,17 +23,17 @@
     </div>
   </header>
 
-  <main>
+  <main id="main" tabindex="-1">
     <!-- Banner: title and pitch -->
     <section class="banner">
       <div class="art" aria-hidden="true">
         <span class="art-label">On air</span>
-        <canvas class="wave" data-wave="rendu3"></canvas>
+        <canvas class="wave" data-wave="rendu3" aria-hidden="true"></canvas>
       </div>
       <div class="wrap">
         <p class="kind">Sound design</p>
         <h1>Radio story</h1>
-        <p class="pitch">A story told like a radio show. I wrote the script, then built the whole sound design in Reaper.</p>
+        <p class="pitch">A story told like a radio show. I wrote the script, then made every sound of it in Reaper.</p>
       </div>
     </section>
 
@@ -66,7 +67,7 @@
             <svg class="icon-play" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z"/></svg>
             <svg class="icon-pause" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 2.5h3v11h-3zM9.5 2.5h3v11h-3z"/></svg>
           </button>
-          <canvas class="wave" data-wave="rendu3" role="img" aria-label="Waveform of Radio story. Click to jump to a moment."></canvas>
+          <canvas class="wave" data-wave="rendu3"></canvas>
           <audio preload="metadata" src="../assets/audio/rendu3-radio-story.mp3"></audio>
         </div>
       </section>
@@ -108,13 +109,17 @@
       </section>
 
       <aside class="cta-contact" aria-label="Contact">
-        <p>Want to talk about this project?</p>
+        <div>
+          <p>Want to talk about this project?</p>
+          <p class="cta-mail">zeitoun.anthony@gmail.com</p>
+        </div>
         <div class="btns">
           <a class="btn primary" href="mailto:zeitoun.anthony@gmail.com">Send me an email</a>
-          <a class="btn" href="https://www.linkedin.com/in/anthony-zeitoun-32725a230" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn" href="../assets/cv/Anthony-Zeitoun-CV.pdf" download>Download my CV</a>
+          <a class="btn" href="https://www.linkedin.com/in/anthony-zeitoun-32725a230" target="_blank" rel="noopener">LinkedIn<span class="ext" aria-hidden="true">↗</span><span class="visually-hidden"> (opens in a new tab)</span></a>
         </div>
       </aside>
-      <nav class="next" aria-label="Other projects">
+      <nav class="next" aria-label="Project navigation">
         <a class="btn ghost" href="../index.html">All projects</a>
         <a class="btn primary" href="pixhell.html">Next: Pix&#x27;hell</a>
       </nav>
@@ -124,7 +129,7 @@
   <footer class="footer">
     <div class="wrap">
       <p>Anthony Zeitoun, 2026</p>
-      <p class="footer-links"><a href="mailto:zeitoun.anthony@gmail.com">Email</a> <a href="https://www.linkedin.com/in/anthony-zeitoun-32725a230" target="_blank" rel="noopener">LinkedIn</a> <a href="https://akktarus.itch.io" target="_blank" rel="noopener">itch.io</a> <a href="../about.html">About me</a></p>
+      <p class="footer-links"><a href="mailto:zeitoun.anthony@gmail.com">Email</a> <a href="https://www.linkedin.com/in/anthony-zeitoun-32725a230" target="_blank" rel="noopener">LinkedIn<span class="ext" aria-hidden="true">↗</span><span class="visually-hidden"> (opens in a new tab)</span></a> <a href="https://akktarus.itch.io" target="_blank" rel="noopener">itch.io<span class="ext" aria-hidden="true">↗</span><span class="visually-hidden"> (opens in a new tab)</span></a> <a href="../about.html">About me</a></p>
     </div>
   </footer>
 

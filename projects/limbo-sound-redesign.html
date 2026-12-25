@@ -8,6 +8,7 @@
   <link rel="stylesheet" href="../assets/css/style.css">
 </head>
 <body class="theme-limbo">
+  <a class="skip" href="#main">Skip to content</a>
 
   <header class="topbar">
     <div class="wrap">
@@ -22,17 +23,17 @@
     </div>
   </header>
 
-  <main>
+  <main id="main" tabindex="-1">
     <!-- Banner: title and pitch -->
     <section class="banner">
       <div class="art" aria-hidden="true">
         <span class="art-label">Wwise</span>
-        <canvas class="wave" data-wave="limbo"></canvas>
+        <canvas class="wave" data-wave="limbo" aria-hidden="true"></canvas>
       </div>
       <div class="wrap">
         <p class="kind">Sound design</p>
         <h1>Limbo – Sound redesign</h1>
-        <p class="pitch">I created a new sound design for Limbo and integrated it with Wwise. The video presents what I changed.</p>
+        <p class="pitch">I recorded, edited and integrated new sounds for Limbo with Wwise. The video shows what I changed.</p>
       </div>
     </section>
 
@@ -64,6 +65,7 @@
           allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen"
           loading="lazy"></iframe>
       </div>
+      <p class="video-alt">Video not showing? <a href="https://www.youtube.com/watch?v=UI0gjj5LxZI" target="_blank" rel="noopener">Watch on YouTube<span class="ext" aria-hidden="true">↗</span><span class="visually-hidden"> (opens in a new tab)</span></a></p>
 
       <!-- 01 -->
       <section class="part" aria-labelledby="h-decisions">
@@ -95,13 +97,17 @@
       </section>
 
       <aside class="cta-contact" aria-label="Contact">
-        <p>Want to talk about this project?</p>
+        <div>
+          <p>Want to talk about this project?</p>
+          <p class="cta-mail">zeitoun.anthony@gmail.com</p>
+        </div>
         <div class="btns">
           <a class="btn primary" href="mailto:zeitoun.anthony@gmail.com">Send me an email</a>
-          <a class="btn" href="https://www.linkedin.com/in/anthony-zeitoun-32725a230" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn" href="../assets/cv/Anthony-Zeitoun-CV.pdf" download>Download my CV</a>
+          <a class="btn" href="https://www.linkedin.com/in/anthony-zeitoun-32725a230" target="_blank" rel="noopener">LinkedIn<span class="ext" aria-hidden="true">↗</span><span class="visually-hidden"> (opens in a new tab)</span></a>
         </div>
       </aside>
-      <nav class="next" aria-label="Other projects">
+      <nav class="next" aria-label="Project navigation">
         <a class="btn ghost" href="../index.html">All projects</a>
         <a class="btn primary" href="radio-story.html">Next: Radio story</a>
       </nav>
@@ -111,7 +117,7 @@
   <footer class="footer">
     <div class="wrap">
       <p>Anthony Zeitoun, 2026</p>
-      <p class="footer-links"><a href="mailto:zeitoun.anthony@gmail.com">Email</a> <a href="https://www.linkedin.com/in/anthony-zeitoun-32725a230" target="_blank" rel="noopener">LinkedIn</a> <a href="https://akktarus.itch.io" target="_blank" rel="noopener">itch.io</a> <a href="../about.html">About me</a></p>
+      <p class="footer-links"><a href="mailto:zeitoun.anthony@gmail.com">Email</a> <a href="https://www.linkedin.com/in/anthony-zeitoun-32725a230" target="_blank" rel="noopener">LinkedIn<span class="ext" aria-hidden="true">↗</span><span class="visually-hidden"> (opens in a new tab)</span></a> <a href="https://akktarus.itch.io" target="_blank" rel="noopener">itch.io<span class="ext" aria-hidden="true">↗</span><span class="visually-hidden"> (opens in a new tab)</span></a> <a href="../about.html">About me</a></p>
     </div>
   </footer>
 

@@ -48,25 +48,92 @@
       return;
     }
 
+    // The name of the track, taken from the play button ("Play Radio story").
+    const name = (button.getAttribute("aria-label") || "the sound").replace(/^Play\s+/i, "");
+
+    // Elapsed / total time, shown next to the waveform.
+    const time = document.createElement("span");
+    time.className = "time";
+    time.setAttribute("aria-hidden", "true"); // the slider below already says it
+    block.appendChild(time);
+
+    // Loading and error messages, read out by screen readers.
+    const status = document.createElement("p");
+    status.className = "status";
+    status.setAttribute("role", "status");
+    block.appendChild(status);
+
+    // The waveform is also a slider: Tab to it, then arrows move 5 seconds.
+    canvas.setAttribute("tabindex", "0");
+    canvas.setAttribute("role", "slider");
+    canvas.setAttribute("aria-label", "Position in " + name);
+    canvas.setAttribute("aria-valuemin", "0");
+
+    const clock = function (s) {
+      if (!isFinite(s)) return "0:00";
+      const m = Math.floor(s / 60);
+      const r = Math.floor(s % 60);
+      return m + ":" + (r < 10 ? "0" : "") + r;
+    };
+
     const redraw = function () {
-      draw(canvas, audio.duration ? audio.currentTime / audio.duration : 0);
+      const total = audio.duration;
+      draw(canvas, total ? audio.currentTime / total : 0);
+      time.textContent = clock(audio.currentTime) + " / " + clock(total);
+      canvas.setAttribute("aria-valuemax", String(Math.round(total || 0)));
+      canvas.setAttribute("aria-valuenow", String(Math.round(audio.currentTime)));
+      canvas.setAttribute("aria-valuetext", clock(audio.currentTime) + " of " + clock(total));
     };
     redraw();
 
+    const showError = function () {
+      status.textContent = "The sound could not load. ";
+      const link = document.createElement("a");
+      link.href = audio.currentSrc || audio.getAttribute("src");
+      link.textContent = "Open the sound file";
+      status.appendChild(link);
+    };
+
+    const play = function () {
+      // Not loaded enough yet: say so, instead of a button that seems dead.
+      if (audio.readyState < 3) status.textContent = "Loading…";
+      const p = audio.play();
+      if (p && p.catch) p.catch(function () { if (audio.error) showError(); else status.textContent = ""; });
+    };
+
     button.addEventListener("click", function () {
-      if (audio.paused) audio.play();
+      if (audio.paused) play();
       else audio.pause();
     });
     audio.addEventListener("play", function () { button.setAttribute("aria-pressed", "true"); });
     audio.addEventListener("pause", function () { button.setAttribute("aria-pressed", "false"); });
+    audio.addEventListener("waiting", function () { status.textContent = "Loading…"; });
+    audio.addEventListener("playing", function () { status.textContent = ""; });
+    audio.addEventListener("error", showError);
     audio.addEventListener("timeupdate", redraw);
     audio.addEventListener("loadedmetadata", redraw);
+
+    const seekTo = function (seconds) {
+      if (!audio.duration) return;
+      audio.currentTime = Math.min(Math.max(seconds, 0), audio.duration);
+      redraw();
+    };
 
     canvas.addEventListener("click", function (e) {
       const rect = canvas.getBoundingClientRect();
       const x = (e.clientX - rect.left) / rect.width;
-      if (audio.duration) audio.currentTime = x * audio.duration;
-      if (audio.paused) audio.play();
+      seekTo(x * audio.duration);
+      if (audio.paused) play();
+    });
+
+    canvas.addEventListener("keydown", function (e) {
+      const step = { ArrowRight: 5, ArrowUp: 5, ArrowLeft: -5, ArrowDown: -5 }[e.key];
+      if (step !== undefined) seekTo(audio.currentTime + step);
+      else if (e.key === "Home") seekTo(0);
+      else if (e.key === "End") seekTo(audio.duration);
+      else if (e.key === " " || e.key === "Enter") { audio.paused ? play() : audio.pause(); }
+      else return;
+      e.preventDefault();
     });
 
     canvas._redraw = redraw;

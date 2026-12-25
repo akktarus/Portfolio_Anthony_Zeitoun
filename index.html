@@ -8,6 +8,7 @@
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
+  <a class="skip" href="#main">Skip to content</a>
 
   <div class="top-banner">
   <header class="topbar">
@@ -28,10 +29,8 @@
         <h1 id="name">Anthony<br>Zeitoun</h1>
         <p class="title">Game Designer</p>
         <p class="bio">
-          Passionate about playing and making games since I was little, I'm always
-          trying new styles of games to understand what players enjoy. I'm currently
-          in my final year of video game studies at the Haute École Albert Jacquard
-          in Namur, Belgium.
+          Final-year game design student at the Haute École Albert Jacquard
+          in Namur, Belgium. I design, document and prototype gameplay systems.
         </p>
         <ul class="badges" aria-label="Tools I use">
           <li class="badge tool">Unreal Engine</li>
@@ -73,7 +72,7 @@
     <div class="ground-strip" aria-hidden="true"></div>
   </div>
 
-  <main>
+  <main id="main" tabindex="-1">
     <!-- ============ 1. WHO I AM ============ -->
 
 
@@ -179,7 +178,7 @@
       <div class="small-grid">
         <article class="small">
           <h3><a href="projects/limbo-sound-redesign.html">Limbo – Sound redesign</a></h3>
-          <p class="pitch">A new sound design for Limbo, made with Wwise.</p>
+          <p class="pitch">New sounds recorded, edited and integrated with Wwise.</p>
           <ul class="badges">
             <li class="badge role">Sound designer</li>
             <li class="badge tool">Wwise</li>
@@ -191,7 +190,7 @@
 
         <article class="small">
           <h3><a href="projects/radio-story.html">Radio story</a></h3>
-          <p class="pitch">From a script I wrote, a fully sound-designed story in the style of a radio show.</p>
+          <p class="pitch">A story told like a radio show, from a script I wrote.</p>
           <ul class="badges">
             <li class="badge role">Sound designer</li>
             <li class="badge role">Writer</li>
@@ -202,7 +201,7 @@
               <svg class="icon-play" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z"/></svg>
               <svg class="icon-pause" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 2.5h3v11h-3zM9.5 2.5h3v11h-3z"/></svg>
             </button>
-            <canvas class="wave" data-wave="rendu3" role="img" aria-label="Waveform of Radio story. Click to jump to a moment."></canvas>
+            <canvas class="wave" data-wave="rendu3"></canvas>
             <audio preload="metadata" src="assets/audio/rendu3-radio-story.mp3"></audio>
           </div>
           <div class="cta"><a class="btn" href="projects/radio-story.html">See the project</a></div>
@@ -237,7 +236,7 @@
   <footer class="footer">
     <div class="wrap">
       <p>Anthony Zeitoun, 2026</p>
-      <p class="footer-links"><a href="mailto:zeitoun.anthony@gmail.com">Email</a> <a href="https://www.linkedin.com/in/anthony-zeitoun-32725a230" target="_blank" rel="noopener">LinkedIn</a> <a href="https://akktarus.itch.io" target="_blank" rel="noopener">itch.io</a> <a href="about.html">About me</a></p>
+      <p class="footer-links"><a href="mailto:zeitoun.anthony@gmail.com">Email</a> <a href="https://www.linkedin.com/in/anthony-zeitoun-32725a230" target="_blank" rel="noopener">LinkedIn<span class="ext" aria-hidden="true">↗</span><span class="visually-hidden"> (opens in a new tab)</span></a> <a href="https://akktarus.itch.io" target="_blank" rel="noopener">itch.io<span class="ext" aria-hidden="true">↗</span><span class="visually-hidden"> (opens in a new tab)</span></a> <a href="about.html">About me</a></p>
     </div>
   </footer>
 
