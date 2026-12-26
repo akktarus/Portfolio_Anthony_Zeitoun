@@ -30,7 +30,7 @@
       <div class="wrap">
         <p class="kind">Video game, Game Boy style exploration</p>
         <h1>Into the Darkness</h1>
-        <p class="pitch">You can only see what you hear. Every step sends out a sound wave that lights up the maze around you, and tells the blind monsters where you are.</p>
+        <p class="pitch">You can only see what you hear. Find your way through a dark maze where every step lights your path, and tells the blind monsters where you are.</p>
       </div>
     </section>
 
@@ -91,8 +91,16 @@
             </li>
             <li>
               <ul class="badges"><li class="badge role">Game design</li></ul>
-              <h3>A stone to lure the monsters</h3>
-              <p>The player can throw a stone. Where it lands, it creates its own sound wave, which lights up a distant spot and draws the enemies away from the player.</p>
+              <h3>One stone, two problems solved</h3>
+              <p><strong>Problem:</strong> While testing my own game, I kept getting softlocked. Footsteps did not reveal enough of the maze, and when a monster blocked the path, I had no way to move it.</p>
+              <p><strong>What I changed:</strong> I added a stone the player can throw. It follows the same rule as footsteps: where it lands, its sound gives light and attracts monsters.</p>
+              <p><strong>Goal:</strong> Let the player see further ahead, or lure a monster away and clear the path. Noise is no longer only a danger, it is also a tool.</p>
+            </li>
+            <li>
+              <ul class="badges"><li class="badge role">Game design</li></ul>
+              <h3>Unlimited stones, because the fear is being lost</h3>
+              <p><strong>The question:</strong> If the player never runs out of stones, does the tension disappear?</p>
+              <p><strong>My choice:</strong> I kept them unlimited. The tension comes from not knowing where you are going or where you came from. A stone shows you one spot, not the way out, and you can always move a monster that blocks you.</p>
             </li>
             <li>
               <ul class="badges"><li class="badge role">Game design</li><li class="badge role">Level design</li></ul>
@@ -103,13 +111,6 @@
               <ul class="badges"><li class="badge role">Gameplay programming</li></ul>
               <h3>A shader for the four-green palette</h3>
               <p>A screen shader measures the brightness of each pixel and replaces it with one of the four Game Boy greens, so the whole screen always respects the palette.</p>
-              <pre class="code"><code>float brightness = (screen_col.r + screen_col.g + screen_col.b) / 3.0;
-brightness = floor(brightness * 4.0) / 4.0;
-
-if (brightness &lt; 0.1)      final_color = color_1;  // darkest green
-else if (brightness &lt; 0.3) final_color = color_2;
-else if (brightness &lt; 0.7) final_color = color_3;
-else                        final_color = color_4;  // lightest green</code></pre>
             </li>
           </ol>
         </div>

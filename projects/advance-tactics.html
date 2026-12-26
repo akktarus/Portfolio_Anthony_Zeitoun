@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Advance Tactics: Deckbound – Anthony Zeitoun</title>
-  <meta name="description" content="Advance Tactics: Deckbound, a deck-building tactical RPG made in Unity. Anthony Zeitoun: gameplay programmer and balancing tools.">
+  <meta name="description" content="Advance Tactics: Deckbound, a deck-building tactical RPG made in Unity. Anthony Zeitoun: game designer and gameplay programmer.">
   <link rel="stylesheet" href="../assets/css/style.css">
 </head>
 <body class="theme-tactics">
@@ -40,8 +40,8 @@
         <div>
           <h2>My role</h2>
           <ul class="badges">
+            <li class="badge role">Game designer</li>
             <li class="badge role">Gameplay programmer</li>
-            <li class="badge role">Balancing tools</li>
           </ul>
         </div>
         <div>
@@ -92,6 +92,20 @@
           <h2 id="h-decisions">My key decisions</h2>
           <ol class="decisions">
             <li>
+              <ul class="badges"><li class="badge role">Game design</li></ul>
+              <h3>Every class has a job, a prey and a predator</h3>
+              <p><strong>Goal:</strong> No class should be the best choice in every fight, so that who you recruit and who you send stays a tactical decision.</p>
+              <p><strong>What I designed:</strong> I started from familiar character tropes. The barbarian is the shield, the archer hits from a distance, the assassin strikes and gets out, and the mage is a glass cannon.</p>
+              <p><strong>Matchups:</strong> Each class is strong against one enemy and weak against another. The archer takes down skeletons quickly, but dies fast when facing two enemies at once.</p>
+            </li>
+            <li>
+              <ul class="badges"><li class="badge role">Game design</li></ul>
+              <h3>Allies are powerful, so they are rare</h3>
+              <p><strong>Problem:</strong> You pay for an ally once, and it keeps acting every turn after that. If you could summon fifteen archers, nothing would be at stake.</p>
+              <p><strong>What we decided:</strong> Character cards cost 3 mana, can only be used once, and rarely drop from monsters: a drop weight of 5, against 50 for a basic buff.</p>
+              <p><strong>Goal:</strong> Keep the fights challenging, so that every new ally matters.</p>
+            </li>
+            <li>
               <ul class="badges"><li class="badge role">Gameplay programming</li></ul>
               <h3>Classes and cards built as data</h3>
               <p>I built classes and cards on Unity's ScriptableObjects. Every class is a file holding its base stats (speed, range, damage, max HP, resistance), how they grow, and its 3D model. Changing a value means editing a field, not the code.</p>
@@ -101,9 +115,9 @@
               </figure>
             </li>
             <li>
-              <ul class="badges"><li class="badge role">Balancing tools</li></ul>
+              <ul class="badges"><li class="badge role">Tools</li></ul>
               <h3>Creating content in a few clicks</h3>
-              <p>I added a Card Game sub-menu to Unity's Create menu and scripts that create a new card or class in seconds. Between two playtests, we could switch from a card to a character or to the level layout very quickly, and test new values right away.</p>
+              <p>I added a Card Game sub-menu to Unity's Create menu and scripts that create a new card or class in seconds. Between two playtests, we could switch from a card to a character or to the level layout very quickly, and test new values right away. Hugo and I balanced the game together: our sheet records 13 rounds of tests.</p>
               <figure class="figure">
                 <img src="../assets/img/advance-tactics-create-menu.png" alt="Unity right-click menu: Create, Card Game, New Card" loading="lazy">
                 <figcaption>Right-click, Create, Card Game, New Card.</figcaption>
@@ -141,8 +155,8 @@
         <div>
           <h2 id="h-team">The team</h2>
           <ul class="team">
-            <li class="me"><strong>Anthony Zeitoun</strong><span>Gameplay programmer, balancing tools</span></li>
-            <li><strong>Hugo Demeuse</strong><span>Co-creator, game designer in charge of balancing</span></li>
+            <li class="me"><strong>Anthony Zeitoun</strong><span>Game designer (cards, characters, core systems, balancing), gameplay programmer</span></li>
+            <li><strong>Hugo Demeuse</strong><span>Co-creator, game designer (balancing, level design)</span></li>
           </ul>
         </div>
       </section>
